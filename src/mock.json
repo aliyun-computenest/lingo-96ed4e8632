@@ -1,0 +1,26 @@
+{
+  "behaviorPaths": [
+    { "id": 1, "userId": "U001", "page": "首页", "time": "09:15:22", "duration": 120 },
+    { "id": 2, "userId": "U001", "page": "产品详情页", "time": "09:17:30", "duration": 85 },
+    { "id": 3, "userId": "U001", "page": "购物车", "time": "09:19:05", "duration": 45 },
+    { "id": 4, "userId": "U001", "page": "结算页", "time": "09:20:10", "duration": 180 },
+    { "id": 5, "userId": "U001", "page": "支付成功", "time": "09:23:25", "duration": 15 }
+  ],
+  "conversionFunnel": [
+    { "step": "访问网站", "count": 10000, "rate": "100%" },
+    { "step": "浏览商品", "count": 7500, "rate": "75%" },
+    { "step": "加入购物车", "count": 3000, "rate": "40%" },
+    { "step": "进入结算", "count": 1500, "rate": "50%" },
+    { "step": "完成支付", "count": 1200, "rate": "80%" }
+  ],
+  "heatmapData": [
+    { "x": 20, "y": 15, "value": 80 },
+    { "x": 45, "y": 30, "value": 65 },
+    { "x": 70, "y": 25, "value": 90 },
+    { "x": 30, "y": 60, "value": 45 },
+    { "x": 80, "y": 70, "value": 75 },
+    { "x": 50, "y": 50, "value": 100 },
+    { "x": 60, "y": 40, "value": 55 },
+    { "x": 25, "y": 80, "value": 35 }
+  ]
+}
